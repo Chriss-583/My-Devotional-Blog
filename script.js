@@ -117,6 +117,41 @@ function formatDate(timestamp) {
   });
 }
 
+// EmailJS configuration (optional) — fill in to receive email alerts on new comments
+const emailjsConfig = {
+  serviceId: "service_v9loe7g",
+  templateId: "template_qn286m8",
+  publicKey: "_wBRQK3i1YKNwuA3c",
+};
+
+async function notifyAuthorByEmail(postId, author, text) {
+  if (
+    !emailjsConfig.serviceId ||
+    emailjsConfig.serviceId === "YOUR_SERVICE_ID"
+  ) {
+    return;
+  }
+
+  try {
+    await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        service_id: emailjsConfig.serviceId,
+        template_id: emailjsConfig.templateId,
+        user_id: emailjsConfig.publicKey,
+        template_params: {
+          post_id: postId,
+          author,
+          message: text,
+        },
+      }),
+    });
+  } catch (error) {
+    console.warn("Email notification failed:", error);
+  }
+}
+
 // Post a new top-level comment
 async function addComment() {
   if (!db) {
@@ -155,6 +190,8 @@ async function addComment() {
       likes: 0,
       createdAt: serverTimestamp(),
     });
+
+    notifyAuthorByEmail(getPostId(), author, text);
 
     commentInput.value = "";
     updateCharCount();
