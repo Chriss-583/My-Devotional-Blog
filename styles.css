@@ -127,39 +127,126 @@ footer {
 }
 
 /* --- Comment Section --- */
+
+/* COMMENTS SECTION */
 .comments {
-  margin-top: 30px;
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
 }
 
 .comments h3 {
-  color: #fff;
+  margin-bottom: 15px;
 }
 
-.comments input {
-  padding: 10px;
-  width: 80%;
-  border: 1px solid #333;
-  background: #000;
-  color: #fff;
-  margin-right: 5px;
+.comments textarea {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.comments input[type="text"],
+.reply-form input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.comment-form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
 }
 
 .comments button {
-  padding: 10px 15px;
-  border: none;
-  background-color: #222;
-  color: #fff;
+  margin-top: 0;
+  padding: 10px 22px;
   cursor: pointer;
+  border: none;
+  border-radius: 5px;
 }
 
-.comments button:hover {
-  background-color: #333;
-}
-
-#commentList {
+.comment-item {
+  padding: 15px;
   margin-top: 15px;
-  border-top: 1px solid #222;
-  padding-top: 10px;
+  border-bottom: 1px solid #ccc;
+  overflow-wrap: anywhere;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.comment-item p {
+  margin-bottom: 8px;
+}
+
+.comment-item small {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.comment-action-btn {
+  padding: 4px 10px !important;
+  font-size: 13px;
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.reply-form {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.reply-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.comment-replies {
+  margin-top: 12px;
+  margin-left: 20px;
+  padding-left: 14px;
+  border-left: 2px solid #ddd;
+}
+
+.reply-item {
+  padding: 8px 0;
+}
+
+.comment-notice {
+  padding: 12px;
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 6px;
+  font-size: 14px;
 }
 
 /* ABOUT AUTHOR PAGE */

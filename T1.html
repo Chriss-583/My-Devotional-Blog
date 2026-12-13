@@ -7,7 +7,7 @@
     <title>Gospel of Christ Jesus</title>
 
     <link rel="stylesheet" href="styles.css" />
-    <script defer src="script.js"></script>
+    <script type="module" src="./script.js"></script>
 
     <link rel="icon" type="image/png" href="assets/apple-touch-icon.png" />
   </head>
@@ -25,7 +25,7 @@
 
           <div class="dropdown-content">
             <a href="T1.html">Gospel of Christ Jesus</a>
-            <a href="#">Peace of Mind</a>
+            <a href="T2.html">You Are A Spirit</a>
             <a href="#">Faith and Strength</a>
             <a href="#">Daily Prayers</a>
           </div>
@@ -40,19 +40,33 @@
       <!-- SESSION CONTENT FROM JSON -->
       <div id="sessionContent"></div>
 
-      <!-- COMMENTS -->
+      <!-- COMMENTS SECTION -->
       <section class="comments">
-        <h3>Leave a Comment</h3>
+        <h3>Comments <span id="commentCount"></span></h3>
 
         <input
+          id="commentAuthor"
           type="text"
-          id="commentInput"
-          placeholder="Write your thoughts..."
+          placeholder="Your name (optional)"
+          maxlength="60"
         />
 
-        <button onclick="addComment()">Post</button>
+        <textarea
+          id="commentInput"
+          placeholder="Write your thoughts..."
+          maxlength="1000"
+          rows="4"
+        ></textarea>
 
-        <div id="commentList"></div>
+        <div class="comment-form-footer">
+          <small id="charCount">0 / 1000</small>
+          <button id="postCommentBtn" type="button">Post Comment</button>
+        </div>
+
+        <!-- DISPLAY COMMENTS -->
+        <div id="commentList">
+          <p>Loading comments...</p>
+        </div>
       </section>
     </main>
 
