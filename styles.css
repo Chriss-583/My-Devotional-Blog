@@ -287,3 +287,82 @@ footer {
 .about-content p {
   margin-bottom: 20px;
 }
+
+/* CHRISTMAS THEME (T3.html) */
+
+body.christmas-theme {
+  background: linear-gradient(180deg, #0f2e1d 0%, #16422c 45%, #1e4d34 100%);
+  color: #2b2118;
+}
+
+body.christmas-theme header {
+  background: linear-gradient(135deg, #8b131b 0%, #b21f29 100%);
+  border-bottom: 4px solid #d4af37;
+  color: #fffaf0;
+}
+
+body.christmas-theme header h1 {
+  color: #fffaf0;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+body.christmas-theme nav a,
+body.christmas-theme .dropbtn {
+  color: #fffaf0;
+}
+
+body.christmas-theme main {
+  background: #fffdf7;
+  color: #2b2118;
+  border: 2px solid #d4af37;
+  border-radius: 14px;
+  padding: 32px;
+  margin-top: 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.christmas-banner {
+  background: linear-gradient(90deg, #9e1b22, #16422c, #9e1b22);
+  color: #fff8dc;
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #d4af37;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  margin-bottom: 22px;
+}
+
+body.christmas-theme #sessionTitle {
+  color: #8b131b;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 10px;
+}
+
+body.christmas-theme .comments h3 {
+  color: #16422c;
+}
+
+body.christmas-theme #postCommentBtn,
+body.christmas-theme .reply-form button {
+  background-color: #9e1b22;
+  color: #fffaf0;
+}
+
+body.christmas-theme #postCommentBtn:hover,
+body.christmas-theme .reply-form button:hover {
+  background-color: #16422c;
+}
+
+body.christmas-theme .comment-action-btn {
+  background: #f3efe2;
+  color: #16422c;
+  border: 1px solid #d4af37;
+}
+
+body.christmas-theme footer {
+  background: #8b131b;
+  color: #fffaf0;
+  border-top: 3px solid #d4af37;
+}

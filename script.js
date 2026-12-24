@@ -133,7 +133,7 @@ async function notifyAuthorByEmail(postId, author, text) {
   }
 
   try {
-    await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+    const res = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -147,6 +147,9 @@ async function notifyAuthorByEmail(postId, author, text) {
         },
       }),
     });
+    if (!res.ok) {
+      console.error("EmailJS error:", res.status, await res.text());
+    }
   } catch (error) {
     console.warn("Email notification failed:", error);
   }

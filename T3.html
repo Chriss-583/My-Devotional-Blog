@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>The True Meaning of Christmas</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="./script.js"></script>
+
+    <link rel="icon" type="image/png" href="assets/apple-touch-icon.png" />
+  </head>
+
+  <body class="christmas-theme">
+    <header>
+      <h1>🎄 My Devotional Blog 🎄</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Author</a>
+
+        <div class="dropdown">
+          <button class="dropbtn">Topics ▾</button>
+
+          <div class="dropdown-content">
+            <a href="T1.html">Gospel of Christ Jesus</a>
+            <a href="T2.html">You Are A Spirit</a>
+            <a href="T3.html">The True Meaning of Christmas</a>
+            <a href="#">Faith and Strength</a>
+            <a href="#">Daily Prayers</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="christmas-banner">✨ Merry Christmas • Immanuel: God With Us ✨</div>
+
+      <!-- SESSION TITLE -->
+      <h1 id="sessionTitle">Loading...</h1>
+
+      <!-- SESSION CONTENT FROM JSON -->
+      <div id="sessionContent"></div>
+
+      <!-- COMMENTS SECTION -->
+      <section class="comments">
+        <h3>Comments <span id="commentCount"></span></h3>
+
+        <input
+          id="commentAuthor"
+          type="text"
+          placeholder="Your name (optional)"
+          maxlength="60"
+        />
+
+        <textarea
+          id="commentInput"
+          placeholder="Write your thoughts..."
+          maxlength="1000"
+          rows="4"
+        ></textarea>
+
+        <div class="comment-form-footer">
+          <small id="charCount">0 / 1000</small>
+          <button id="postCommentBtn" type="button">Post Comment</button>
+        </div>
+
+        <div id="commentList">
+          <p>Loading comments...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        © 2026 My Devotional Blog<br />
+        All Rights Reserved.
+      </p>
+    </footer>
+  </body>
+</html>
